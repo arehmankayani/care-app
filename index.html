@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Her & Child Care Companion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Her & Child Care Companion</h1>
+    <p>A simple daily wellness app focused on women’s health and child caring.</p>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="women-health-title">
+      <h2 id="women-health-title">Women’s Health Tracker</h2>
+      <form id="health-form" class="grid-form">
+        <label>
+          Water (glasses)
+          <input type="number" min="0" id="water" required />
+        </label>
+        <label>
+          Sleep (hours)
+          <input type="number" min="0" step="0.5" id="sleep" required />
+        </label>
+        <label>
+          Mood
+          <select id="mood" required>
+            <option value="">Select mood</option>
+            <option>Happy</option>
+            <option>Neutral</option>
+            <option>Low</option>
+            <option>Stressed</option>
+          </select>
+        </label>
+        <label>
+          Notes
+          <textarea id="notes" rows="3" placeholder="Any symptoms or concerns..."></textarea>
+        </label>
+        <button type="submit">Save Today’s Entry</button>
+      </form>
+      <p id="health-message" class="message" aria-live="polite"></p>
+      <ul id="health-history" class="history"></ul>
+    </section>
+
+    <section class="card" aria-labelledby="child-care-title">
+      <h2 id="child-care-title">Child Care Routine</h2>
+      <form id="task-form" class="task-row">
+        <input id="task-input" type="text" placeholder="Add care task (e.g., Feed baby, Story time)" required />
+        <button type="submit">Add Task</button>
+      </form>
+      <ul id="task-list" class="tasks"></ul>
+
+      <h3>Quick Tips</h3>
+      <ul class="tips">
+        <li>Keep vaccinations and growth checks up to date.</li>
+        <li>Maintain hand hygiene before feeding and after diaper changes.</li>
+        <li>Ensure age-appropriate sleep schedules and safe sleep positions.</li>
+        <li>Talk, read, and play daily to support early development.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>This app is for wellness tracking and not a substitute for medical advice.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
